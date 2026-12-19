@@ -13,6 +13,9 @@
 <br><br>
 
 <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-0D1117?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-6D28D9?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/TECHNOLOGY-0D1117?style=for-the-badge&logoColor=white"/>
+
 
 <br><br>
 
