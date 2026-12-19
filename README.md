@@ -39,7 +39,7 @@ focus:
 
 ---
 
-## `02 // ARSENAL`
+## `02 // TOOLS`
 
 <div align="center">
 
@@ -57,16 +57,17 @@ learning:
   - Python
   - Data Structures & Algorithms
   - Web Development
-
-philosophy: "Learn by building."
-status: "Learning, experimenting, and evolving."
+IMPROVING IN :- 
+- programming fundamentals
+- Data Structures and Algorithms
+- Coding and problem solving
 ```
 
 ---
 
 <div align="center">
 
-<code>THE BUILD CONTINUES.</code>
+<code>CONTINUING LEARNING AND CREATING.</code>
 
 <br><br>
 
